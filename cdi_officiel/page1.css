@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  background-image: url(Malphite_0.jpg);
+  background-size: cover;         
+  background-position: center;   
+  background-repeat: no-repeat;   
+  height: 100vh;                 
+  margin: 0;
+}
+
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px;
+  background-color: #222;
+
+}
+.fonctionne {
+  width: 100px;
+  border-radius: 1200%;
+  border: 4px solid #1ab724;
+}
+
+
+
+nav a {
+  margin-left: 60px;
+  color: rgb(9, 122, 26);
+  text-shadow: 
+    2px 2px 0 #000,
+    4px 4px 0 #555;
+  font-size: 54px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Section galerie */
+
+main {
+  flex: 1; /* pousse le footer vers le bas */
+}
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  padding: 50px 20px;
+  flex-wrap: wrap;
+}
+
+.gallery-item {
+  background-color: #1c1c1c;
+  padding: 10px;
+  border-radius: 8px;
+  width: 400px;
+  height: 500px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(255,255,255,0.1);
+  margin-top: 15px;
+  font-size: 16px;;
+  color: #ccc;
+
+}
+
+.gallery-item img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.TITRE{
+    padding: 5%;
+    font-size: 36px;
+}
+
+.text{
+    padding: 5%;
+    font-size: 20px;
+}
+.btn-connexion {
+  display: inline-block;
+  padding: 20px 40px;
+  font-size: 30px;
+  font-weight: bold;
+  background-color: rgb(9, 122, 26); /* Couleur LinkedIn ou personnalisée */
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.2s ease, background-color 0.3s ease;
+  display: block;
+  width: 500px;
+  margin: 0 auto;
+}
+
+.btn-connexion:hover {
+  background-color: #0077B5;
+  transform: scale(1.05);
+}
+
+
+
+/* Footer */
+footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 30px 0;
+}
+
+.socials a {
+  margin: 0 10px;
+  color: #00aced;
+  text-decoration: none;
+}
+
+.socials a:hover {
+  text-decoration: underline;
+}

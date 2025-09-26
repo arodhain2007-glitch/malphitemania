@@ -1,0 +1,283 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px;
+  background-color: #222;
+  align-items: center;
+  box-shadow: #000;
+}
+
+.fonctionne {
+  width: 100px;
+  border-radius: 1200%;
+  border: 4px solid #1ab724;
+}
+
+
+
+nav a {
+  margin-left: 70px;
+  color: rgb(9, 122, 26);
+  text-shadow: 
+    2px 2px 0 #000,
+    4px 4px 0 #555;
+  font-size: 54px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+/*body*/
+/* Hero section */
+.hero {
+  position: relative;
+  text-align: center;
+}
+
+.hero img {
+  width: 100%;
+  height: auto;
+  border: 2px solid black; 
+}
+
+.hero h1 {
+  position: absolute;
+  top: 70%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: rgb(9, 122, 26);
+  text-shadow: 
+    0 0 5px #0ff,
+    0 0 10px #0ff,
+    0 0 20px #0ff,
+    0 0 40px rgb(21, 255, 0);
+  font-size: 100px;
+  padding: 10px 20px;
+}
+
+.trait1 {
+  height: 2px;
+  background-color: black;
+  margin: 5%;
+  width: 80%; 
+}
+.actus-banner {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.actus-banner h2 {
+  font-size: 42px;
+  margin-bottom: 30px;
+  margin-top: -120px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  padding: 3%;
+}
+
+.actus-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.actus-card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  width: 350px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+  transition: transform 0.3s ease;
+  border: 2px solid black;
+  margin-right: 7%;
+  margin-left: 3%;
+}
+
+.actus-card:hover {
+  transform: scale(1.03);
+}
+
+.image-placeholder {
+  background-color: #323232;
+  height: 250px;
+  width: 100%;
+}
+/*image dans actu*/
+.journaliste{
+  width: 100%;
+  height: 100%;
+}
+.tou{
+  width: 100%;;
+  height: 100%;
+}
+.chute{
+  width: 100%;
+  height: 100%;
+}
+
+.text-placeholder {
+  padding: 15px;
+}
+
+.text-placeholder h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+
+
+.text-placeholder p {
+  font-size: 20px;
+  color: #000000;
+  margin-bottom: 8px;
+}
+
+.titre_{
+  font-size: 100px;
+}
+.trait2 {
+  height: 2px;
+  background-color: black;
+  margin: 5%;
+  width: 80%; 
+}
+
+.carte{
+  text-align: center;
+  font-size: 42px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  margin-top: -120px;
+}
+/* Cards section */
+.cards {
+  display: flex;
+  justify-content: center;
+  margin: 50px 0;
+  position: relative;
+  background-image: url(mur.png);
+}
+.card {
+  padding: 300px;
+  width: 300px;
+  box-shadow: 0 200px 200px rgba(0,0,0,0.1);
+  text-align: center;
+  position: relative;
+}
+/*cartes*/
+.cailloux{
+  width: 300px;
+  margin-left: -7%;
+  transform: rotate(-15deg);;
+  position:relative;
+  border-radius: 3%;
+  display: inline-block;
+  padding: 10px;
+  background: rgb(255, 255, 255);       /* fond clair */
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+
+}
+.rocher{
+  width: 300px;
+  position:relative;
+  transform: rotate(0deg);
+  display: inline-block;
+  padding: 10px;
+  background: rgb(255, 255, 255);       /* fond clair */
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+
+}
+.macron{
+  transform: rotate(10deg);
+  width: 300px;
+  position:relative;
+  display: inline-block;
+  padding: 10px;
+  background: rgb(255, 255, 255);       /* fond clair */
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+
+}
+
+/*bouton connexion */
+.btn-connexion {
+  display: inline-block;
+  padding: 20px 40px;
+  font-size: 20px;
+  font-weight: bold;
+  background-color: rgb(9, 122, 26); /* Couleur LinkedIn ou personnalisée */
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.2s ease, background-color 0.3s ease;
+  display: block;
+  width: 400px;
+  margin: 0 auto;
+}
+
+.btn-connexion:hover {
+  background-color: #0077B5;
+  transform: scale(1.05);
+}
+/*responsive*/
+@media (max-width: 800px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav {
+    justify-content: center;
+  }
+
+  .hero h1 {
+    font-size: 6vw;
+  }
+
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn-connexion {
+    width: 80%;
+    font-size: 16px;
+  }
+}
+
+/* Footer */
+footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 30px 0;
+}
+
+.socials a {
+  margin: 0 10px;
+  color: #00aced;
+  text-decoration: none;
+}
+
+.socials a:hover {
+  text-decoration: underline;
+}
